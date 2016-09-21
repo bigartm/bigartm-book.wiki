@@ -1,3 +1,7 @@
+* сайт http://sciexplore.org/, сделаный Петей Ромовым 
+* исходники сайта тут: https://github.com/romovpa/arxiv-topics
+* https://github.com/romovpa/arxiv-dataset - набор скриптов, с помощью которых скачивался и обрабатывался arXiv
+
 ```
 From: Peter Romov <romovpa@gmail.com>
 Date: 2016-01-31 10:35 GMT+01:00
